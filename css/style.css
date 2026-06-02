@@ -1,0 +1,47 @@
+.space {
+  height: 100vh;
+  background: linear-gradient(
+    to bottom left,
+    rgb(12, 12, 82),
+    rgb(10, 10, 48),
+    rgb(3, 3, 18),
+    rgb(11, 11, 79),
+    rgb(1, 1, 58)
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.mars {
+  height: 200px;
+  width: 200px;
+  border-radius: 50%;
+  background: linear-gradient(
+    white,
+    rgb(220, 119, 24),
+    rgb(221, 88, 26),
+    orange
+  );
+  position: relative;
+}
+.rocket {
+  height: 50px;
+  width: 50px;
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}
+.rocket:hover {
+  animation: fly 4s linear infinite;
+}
+@keyframes fly {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  75% {
+    transform: translate(0, -200px) rotate(0deg);
+  }
+  100% {
+    transform: translate(0, -200px) rotate(360deg);
+  }
+}
